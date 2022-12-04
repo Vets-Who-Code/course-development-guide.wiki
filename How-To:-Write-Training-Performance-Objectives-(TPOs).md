@@ -5,7 +5,7 @@ The content strategy for writing Training Performance Objectives (TPOs) can be f
 
 **Reference the below as a template:**
 
-| **Task** | ${task-verb} ${task-definition} |
+| **Task** | {{task-verb}} {{task-definition}} |
 | - | - |
 | **Conditions** | ${task-condition} |
 | **Standards** | ${standards-list} |
