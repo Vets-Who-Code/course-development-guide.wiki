@@ -1,5 +1,5 @@
 ## Overview
-The content strategy for writing Training Performance Objectives (TPOs) can be found in the  [CONTENTS section of the README Template](). We add TPOs to a base learning path's Github repo as issues. Those issues will get vended to students as a part of their student repo during the registration process. We write TPOs is sourced from the Army's Task, Conditions, Standards format.
+The content strategy for writing Training Performance Objectives (TPOs) can be found in the  [CONTENTS section of the README Template](https://github.com/Vets-Who-Code/course-development-guide/wiki/Template---Base-README.md#introduction). We add TPOs to a base learning path's Github repo as issues. Those issues will get vended to students as a part of their student repo during the registration process. We write TPOs is sourced from the Army's Task, Conditions, Standards format.
 
 ![image](https://user-images.githubusercontent.com/24581531/205513119-f04a2122-bd2b-456f-b9a4-e9453c85d606.png)
 
