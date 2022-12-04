@@ -14,10 +14,16 @@ Github Markdown doesn't natively support Markdown lists in a table. To write the
 
 ## Example TPO:
 
-| **Task** | DEMONSTRATE the ability to buy milk |
-| - | - |
-| **Conditions** | Given milk is available at a close grocer |
-| **Standards** | <ul><li>travel to the grocer</li><li>find the milk</li><li>wait in line</li><li>purchase milk</li><li>return home</li></ul> |
+# HTML Qualification
 
-## Reference
-- [Old enough](https://www.npr.org/sections/goatsandsoda/2022/04/20/1093153651/a-4-year-old-can-run-errands-alone-and-not-just-on-reality-tv)
+| **Task:** | Demonstrate the ability to build a web page with nested HTML. |
+| - | - |
+| **Conditions:** | This Github repository is downloaded locally and loaded into vs-code. |
+| **Standards:** | In the PR create a HTML webpage with the following: <ul><li>three different types of headings</li><li>At least two paragraphs with at least three different kinds of inline elements</li><li>A `br` and a `hr`</li><li>A header and footer</li><li>Two different `section`s</li><li>An unordered list of at least three items</li><li>An anchor tag with a link</li><li>A Form with a `textarea`, three types of `input`s` and a button </li><li>A table with three columns and three rows with a header, body, and footer</li></ul> |
+
+## Notes:
+- Create a Pull Request (PR) to this Github Repo and assign the `web-qualifed` team. 
+
+## References
+- [Getting to know HTML](https://learn.shayhowe.com/html-css/getting-to-know-html/)
+- [Building Forms](https://learn.shayhowe.com/html-css/building-forms/)
