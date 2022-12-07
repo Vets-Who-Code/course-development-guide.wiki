@@ -17,6 +17,9 @@ The content strategy for writing Training Performance Objectives (TPOs) can be f
 
 Github Markdown doesn't natively support Markdown lists in a table. To write the Standards list in the table we are using the custom built [html md list converter](https://codepen.io/axecopfire-the-sasster/pen/ZERmYLz).
 
+Here are some guides on writing TPOs
+- [Basic Intsructor Training Course](http://www.tlcsem.com/binstrobj.htm)
+
 ## Example TPO:
 
 # HTML Qualification
