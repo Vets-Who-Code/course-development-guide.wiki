@@ -10,6 +10,9 @@ The content strategy for writing Training Performance Objectives (TPOs) can be f
 | - | - |
 | **Conditions** | ${task-condition} |
 | **Standards** | ${standards-list} |
+
+## References
+-
 ```
 
 Github Markdown doesn't natively support Markdown lists in a table. To write the Standards list in the table we are using the custom built [html md list converter](https://codepen.io/axecopfire-the-sasster/pen/ZERmYLz).
