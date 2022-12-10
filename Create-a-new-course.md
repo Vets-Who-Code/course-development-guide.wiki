@@ -1,5 +1,5 @@
 - Create a repo with the name `path` e.g. `js-web-path`
 - Create a team with the same name e.g. `js-web-path` as a part of the Volunteers > Qualifiers team
 - Add issues 
-  - To order them in the student repo add the number prefix to their title
+  - To order them in the student repo add the number prefix to their title e.g. `1. HTML`, `2. CSS`
   - To group them into sections add section labels (This should help to group them in the github project)
