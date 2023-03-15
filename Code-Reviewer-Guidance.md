@@ -12,6 +12,4 @@ Here are the expectations we have for our volunteer code reviewers:
 
 4. **Be respectful:** Remember that our students are veterans who have served our country and are now seeking to improve their lives through education. Constructive feedback should always be given in a respectful and professional manner.
 
-5. **Maintain confidentiality:** Any information obtained during the review process should be kept confidential and not shared with unauthorized parties.
-
-Thank you for your commitment to Vets Who Code. Your contributions as a code reviewer are greatly appreciated and will help our student veterans achieve their coding goals.
+Code reviews with Vets Who Code help students their improve communication skills. The practice of iterating on our code is central to the success of a developer. Code reviewers provide guidance to focus students on efforts that build value from iteration.
