@@ -2,37 +2,37 @@
 
 As a volunteer engineering manager, we expect you to:
 
-## 1. Be committed and reliable
+### 1. Be committed and reliable
 
 - Be committed to the organization and its mission.
 - Attend regular meetings and events as required.
 - Be reliable and responsive to communication from team members.
 
-## 2. Provide guidance and mentorship
+### 2. Provide guidance and mentorship
 
 - Provide guidance and mentorship to engineering team members to help them grow and develop their skills.
 - Be available to answer questions and provide support as needed.
 - Encourage team members to take on new challenges and responsibilities.
 
-## 3. Set clear goals and expectations
+### 3. Set clear goals and expectations
 
 - Set clear goals and expectations for the engineering team.
 - Ensure that team members understand their roles and responsibilities.
 - Establish a clear roadmap for projects and provide regular updates on progress.
 
-## 4. Foster a positive and inclusive culture
+### 4. Foster a positive and inclusive culture
 
 - Foster a positive and inclusive culture within the engineering team.
 - Encourage open communication and feedback.
 - Create an environment where everyone feels valued and respected.
 
-## 5. Manage project timelines and resources
+### 5. Manage project timelines and resources
 
 - Manage project timelines and resources effectively.
 - Ensure that projects are delivered on time and within budget.
 - Identify and mitigate risks and issues as they arise.
 
-## 6. Continuously improve
+### 6. Continuously improve
 
 - Continuously improve processes and workflows to increase efficiency and productivity.
 - Stay up-to-date with industry trends and best practices.
@@ -41,7 +41,7 @@ As a volunteer engineering manager, we expect you to:
 By fulfilling these expectations, you will be contributing to the success of the organization and helping to build a strong and effective engineering team.
 
 
-## In practice:
+# In Practice
 
 ### Engineering Manager for a Cohort
 
