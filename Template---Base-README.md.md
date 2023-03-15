@@ -25,5 +25,8 @@ the VQS Progress Chart or Command Qualifiers List.
 from the date of your first signature to complete this VQS. Failure to complete VQS within the one year
 time limit will result in invalidation of those signatures that go beyond the time limit or in the invalidation of
 the entire VQS. The requirements of this VQS may be satisfied through formal training or self-instruction.
+1. **FINAL INTERVIEW.** To successfully complete this course you must have a final interview with a VQS qualifier. The final interview will be conducted in the form of a mock job interview and will focus solely on the content covered in the course. Candidates should expect to demonstrate their understanding of concepts and skills through practical application and problem-solving scenarios.
+
+
 If you have any questions or are unable to locate references, contact your mentor or qualifier. Good
 Luck!
