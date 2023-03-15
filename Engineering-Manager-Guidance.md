@@ -1,14 +1,45 @@
-# Overview
-As an engineering manager, you can expect to be responsible for leading a team of engineers to deliver high-quality products and services that meet the needs of your organization and its customers. Responsibilities include:
+# Expectations for Volunteer Engineering Manager
 
-- **Leading and managing a team of engineers**: You will be responsible for managing the performance of your team and ensuring that they are working effectively and efficiently. This includes setting goals, providing feedback, and coaching your team members to improve their skills and performance.
-- **Planning and prioritizing work**: You will need to work closely with other stakeholders in your organization to understand the priorities of the organization and ensure that your team is working on the most important projects. This may involve developing project plans, estimating resources, and tracking progress to ensure that deadlines are met.
-- **Ensuring quality**: As an engineering manager, you will need to ensure that the products and services developed by your team meet the highest standards of quality. This may involve establishing and enforcing coding standards, performing code reviews, and implementing testing and quality assurance processes.
-- **Managing budgets and resources**: You will need to manage the resources allocated to your team, including budgets, equipment, and staff. This may involve negotiating with vendors and suppliers to ensure that your team has the resources they need to succeed.
-- **Communicating effectively**: You will need to be an effective communicator, able to articulate complex technical concepts to non-technical stakeholders in a clear and concise manner. You will also need to be able to communicate effectively with your team members, providing feedback, guidance, and support as needed.
-- **Staying up to date with industry trends**: As an engineering manager, you will need to stay up to date with the latest developments in your field, including new technologies, trends, and best practices. This may involve attending conferences, reading industry publications, and networking with other professionals in your field.
+As a volunteer engineering manager, we expect you to:
 
-Overall, as an engineering manager, you can expect to play a critical role in the success of your organization, helping to deliver innovative products and services that meet the needs of your customers and drive growth and profitability for your business.
+## 1. Be committed and reliable
+
+- Be committed to the organization and its mission.
+- Attend regular meetings and events as required.
+- Be reliable and responsive to communication from team members.
+
+## 2. Provide guidance and mentorship
+
+- Provide guidance and mentorship to engineering team members to help them grow and develop their skills.
+- Be available to answer questions and provide support as needed.
+- Encourage team members to take on new challenges and responsibilities.
+
+## 3. Set clear goals and expectations
+
+- Set clear goals and expectations for the engineering team.
+- Ensure that team members understand their roles and responsibilities.
+- Establish a clear roadmap for projects and provide regular updates on progress.
+
+## 4. Foster a positive and inclusive culture
+
+- Foster a positive and inclusive culture within the engineering team.
+- Encourage open communication and feedback.
+- Create an environment where everyone feels valued and respected.
+
+## 5. Manage project timelines and resources
+
+- Manage project timelines and resources effectively.
+- Ensure that projects are delivered on time and within budget.
+- Identify and mitigate risks and issues as they arise.
+
+## 6. Continuously improve
+
+- Continuously improve processes and workflows to increase efficiency and productivity.
+- Stay up-to-date with industry trends and best practices.
+- Seek feedback from team members and other stakeholders to identify areas for improvement.
+
+By fulfilling these expectations, you will be contributing to the success of the organization and helping to build a strong and effective engineering team.
+
 
 ## In practice:
 
